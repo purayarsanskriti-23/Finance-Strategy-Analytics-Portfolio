@@ -1,3 +1,7 @@
+<img width="1597" height="387" alt="s14" src="https://github.com/user-attachments/assets/14322546-7a58-4cd1-96b8-d58519b0a9d1" />
+<img width="1865" height="657" alt="ss 13" src="https://github.com/user-attachments/assets/bb731928-fb2f-4d57-9146-0fdb19883c98" />
+<img width="1322" height="501" alt="ss 12" src="https://github.com/user-attachments/assets/ed49c274-4d17-4eb0-9414-5cdae8e79eff" />
+<img width="1862" height="667" alt="ss 11" src="https://github.com/user-attachments/assets/f2205eba-2838-46a5-90cf-95419e0b5250" />
 
 # Finance, Strategy & Analytics Portfolio
 
