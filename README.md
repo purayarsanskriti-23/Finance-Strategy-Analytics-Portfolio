@@ -38,7 +38,8 @@ Financial Modelling | Microsoft Excel | Business Intelligence | Scenario Analysi
 MoSPI, PIB and NSE corporate financial disclosures.
 
 ### Project Access
-[Download the Interactive Excel Financial Model](./Britannia_Food_Inflation_Project.xlsx)
+[Download the Interactive Excel Financial Model](https://raw.githubusercontent.com/purayarsanskriti-23/Finance-Strategy-Analytics-Portfolio/main/Britannia_Food_Inflation_Project.xlsx)
+
 
 ### Disclaimer
 This is an independent educational research project using publicly available information. Financial scenarios are illustrative and do not represent official company forecasts.
